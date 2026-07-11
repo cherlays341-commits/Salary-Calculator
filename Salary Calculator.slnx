@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Salary Calculator/Salary Calculator.vcxproj" Id="2bec4200-5182-4503-b5fa-3f6b1844355e" />
+</Solution>
